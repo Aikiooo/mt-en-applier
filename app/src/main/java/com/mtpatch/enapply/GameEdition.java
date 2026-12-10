@@ -18,7 +18,7 @@ enum GameEdition {
     JP("jp", "Japan", "jp.gree_ent.mushoku",
             "cad73e991807559422ab03e01424a9d3",
             "b7499781b4d69361fc70fcf2ee08c1ce/__data",
-            1928313L, 0xBC51F8, 0xBC7C78,
+            1937916L, 0xBC51F8, 0xBC7C78,
             "", "", "original_ja.__data",
             "Japanese", "__data", "translation_cache.json"),
 

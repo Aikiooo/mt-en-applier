@@ -31,8 +31,8 @@ $script:BootCfgRelPath  = 'mushoku_coe_cl_Data\boot.config'
 # per-user "LocalLow" folder, which has no reliable env var on every Windows
 # version, so candidate roots are globbed rather than built from $env:LOCALAPPDATA.
 $script:LangBundleGuid = 'cad73e991807559422ab03e01424a9d3'
-$script:LangBundleHash = 'd902b8c2fe4cc80a3a406610cdd34575'
-$script:LangBundleSize = 1928313
+$script:LangBundleHash = '8950b9957516feaf58a69c93d5d96396'
+$script:LangBundleSize = 1937916
 $script:PatchDataDir = Join-Path $env:LOCALAPPDATA 'MT-EN-Applier\pc'
 
 # Resolve the non-ASCII Unity publisher cache dir ("GREE Entertainment_<クロエコ>")
